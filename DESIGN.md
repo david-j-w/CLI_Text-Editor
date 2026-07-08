@@ -1,5 +1,5 @@
 ## **Design doc for HW4**
-### *Creating a text editor I will later add features to!*
+### *Creating a text editor with added features!*
 
 ### `ll_text *append_text(ll_text *list, char *text):`
 * check to see if list exists
