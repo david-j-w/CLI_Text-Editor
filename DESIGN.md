@@ -66,7 +66,7 @@
 
 # Added features:
 
-### Copy:
+### Copy and paste:
 * Just grabs the text from the specified position and uses insert to insert it into the correct line
 
 ### Add:
@@ -74,3 +74,9 @@
 
 ### Exciting colors:
 * Made things a little prettier with ANSI colors.
+
+### Implimented Redo:
+* Held onto the state of the text from undos to be restored if the user changes their mind
+
+### Reverse:
+* Just string reversal on a whole line
